@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hi, I'm Yu.👋
+
+I work on **language model architectures**, with a growing interest in **GPU computing and ML systems**.
 
 <!--
 **yuy-blip/yuy-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
