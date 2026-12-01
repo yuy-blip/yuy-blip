@@ -2,8 +2,9 @@
 
 I work on **language model architectures**, with a growing interest in **GPU computing and ML systems**.
 
-**GPU MODE:** `yuyblip` — B200: [matmul_v2](https://www.gpumode.com/leaderboard/540?tab=rankings) · [vectoradd_v2](https://www.gpumode.com/leaderboard/543?tab=rankings)
+**GPU MODE:** `yuyblip` — B200: [matmul_v3](https://www.gpumode.com/leaderboard/780?tab=rankings) · [vectoradd_v3](https://www.gpumode.com/leaderboard/783?tab=rankings)
 
+<sub>v2 (archived): [matmul_v2](https://www.gpumode.com/leaderboard/540?tab=rankings) #2 · [vectoradd_v2](https://www.gpumode.com/leaderboard/543?tab=rankings) #3</sub>
 <!--
 **yuy-blip/yuy-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
